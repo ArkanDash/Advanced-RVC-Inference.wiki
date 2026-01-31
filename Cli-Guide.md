@@ -4,7 +4,6 @@ A comprehensive command-line interface for the Advanced RVC Inference framework.
 
 ## Table of Contents
 
-- [Installation](#installation)
 - [Quick Start](#quick-start)
 - [Command Reference](#command-reference)
   - [infer - Voice Conversion](#infer---voice-conversion)
@@ -25,21 +24,6 @@ A comprehensive command-line interface for the Advanced RVC Inference framework.
 - [Examples](#examples)
 - [Troubleshooting](#troubleshooting)
 
-## Installation
-
-### From Source
-
-```bash
-# Clone the repository
-git clone https://github.com/ArkanDash/Advanced-RVC-Inference.git
-cd Advanced-RVC-Inference
-
-# Install the package
-pip install -e .
-
-# Or install with all dependencies
-pip install -e .[all]
-```
 
 ### Using the CLI Directly
 
